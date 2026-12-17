@@ -1,5 +1,5 @@
 import { teamType } from "@/interFace/interFace"
-import thumb1 from "../../public/assets/img/team/team-img-1.jpg"
+import thumb1 from "../../public/assets/img/team/bojan.jpeg"
 import thumb2 from "../../public/assets/img/team/team-img-2.jpg"
 import thumb3 from "../../public/assets/img/team/team-img-3.jpg"
 import thumb4 from "../../public/assets/img/team/team-img-4.jpg"

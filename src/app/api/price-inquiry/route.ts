@@ -20,12 +20,12 @@ export async function POST(request: NextRequest) {
 
     // Create email transporter (you'll need to configure this with your email service)
     const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || 'smtp.gmail.com',
+      host: process.env.SMTP_HOST || 'live.smtp.mailtrap.io',
       port: parseInt(process.env.SMTP_PORT || '587'),
       secure: false, // true for 465, false for other ports
       auth: {
-        user: process.env.SMTP_USER || 'your-email@gmail.com',
-        pass: process.env.SMTP_PASS || 'your-app-password',
+        user: process.env.SMTP_USER || 'api',
+        pass: process.env.SMTP_PASS || 'your-api-token',
       },
     });
 
@@ -181,7 +181,7 @@ export async function POST(request: NextRequest) {
 
     // Send email to admin
     await transporter.sendMail({
-      from: process.env.SMTP_USER || 'your-email@gmail.com',
+      from: process.env.FROM_EMAIL || 'office@panda.ba',
       to: process.env.ADMIN_EMAIL || 'office@panda.ba',
       subject: '🐼 Novi upit za cijenu - Knjigovodstveni biro Panda',
       html: adminEmailHtml,
@@ -190,7 +190,7 @@ export async function POST(request: NextRequest) {
     // Send confirmation email to client
     if (email) {
       await transporter.sendMail({
-        from: process.env.SMTP_USER || 'your-email@gmail.com',
+        from: process.env.FROM_EMAIL || 'office@panda.ba',
         to: email,
         subject: 'Potvrda upita za cijenu - Knjigovodstveni biro Panda',
         html: clientEmailHtml,

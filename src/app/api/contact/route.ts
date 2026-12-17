@@ -14,12 +14,12 @@ export async function POST(request: NextRequest) {
 
     // Create email transporter
     const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || 'smtp.gmail.com',
+      host: process.env.SMTP_HOST || 'live.smtp.mailtrap.io',
       port: parseInt(process.env.SMTP_PORT || '587'),
       secure: false,
       auth: {
-        user: process.env.SMTP_USER || 'vanjadjuric.bl@gmail.com',
-        pass: process.env.SMTP_PASS || 'your-app-password',
+        user: process.env.SMTP_USER || 'api',
+        pass: process.env.SMTP_PASS || 'your-api-token',
       },
     });
 
@@ -144,7 +144,7 @@ export async function POST(request: NextRequest) {
 
     // Send email to admin
     await transporter.sendMail({
-      from: process.env.SMTP_USER || 'vanjadjuric.bl@gmail.com',
+      from: process.env.FROM_EMAIL || 'office@panda.ba',
       to: process.env.ADMIN_EMAIL || 'office@panda.ba',
       subject: `🐼 Nova kontakt poruka - ${subject || 'Bez predmeta'}`,
       html: adminEmailHtml,
@@ -153,7 +153,7 @@ export async function POST(request: NextRequest) {
     // Send confirmation email to client
     if (email) {
       await transporter.sendMail({
-        from: process.env.SMTP_USER || 'vanjadjuric.bl@gmail.com',
+        from: process.env.FROM_EMAIL || 'office@panda.ba',
         to: email,
         subject: 'Potvrda kontakt poruke - Knjigovodstveni biro Panda',
         html: clientEmailHtml,
