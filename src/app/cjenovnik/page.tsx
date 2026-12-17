@@ -1,7 +1,7 @@
 import PricingMain from "@/components/pricing/PricingMain";
 import Wrapper from "@/layout/DefaultWrapper";
 
-const Pricing = () => {
+const Cjenovnik = () => {
     return (
         <>
             <Wrapper>
@@ -13,4 +13,4 @@ const Pricing = () => {
     );
 }
 
-export default Pricing
+export default Cjenovnik

@@ -120,9 +120,9 @@
         "async": false
       }
     },
-    "(app-client)/./public/assets/img/service/service-author.png": {
+    "(app-client)/./public/assets/img/service/service-author-bojan.jpg": {
       "*": {
-        "id": "(sc_client)/./public/assets/img/service/service-author.png",
+        "id": "(sc_client)/./public/assets/img/service/service-author-bojan.jpg",
         "name": "*",
         "chunks": [],
         "async": false
@@ -343,6 +343,158 @@
         "chunks": [],
         "async": false
       }
+    },
+    "(app-client)/./public/assets/img/cjenovnik/automehanicar.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/cjenovnik/automehanicar.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/cjenovnik/autoprevoznici.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/cjenovnik/autoprevoznici.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/cjenovnik/frizerski-salon.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/cjenovnik/frizerski-salon.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/cjenovnik/taxi-prevoz.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/cjenovnik/taxi-prevoz.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/cjenovnik/udruzenje-gradjana.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/cjenovnik/udruzenje-gradjana.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/cjenovnik/ugostiteljski-objekat.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/cjenovnik/ugostiteljski-objekat.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-1.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-1.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-10.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-10.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-11.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-11.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-12.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-12.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-13.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-13.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-2.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-2.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-3.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-3.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-4.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-4.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-5.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-5.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-6.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-6.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-7.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-7.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-8.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-8.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
+    },
+    "(app-client)/./public/assets/img/project/project-img-9.jpg": {
+      "*": {
+        "id": "(sc_client)/./public/assets/img/project/project-img-9.jpg",
+        "name": "*",
+        "chunks": [],
+        "async": false
+      }
     }
   },
   "edgeSSRModuleMapping": {},
@@ -535,7 +687,7 @@
       "id": "(app-client)/./public/assets/img/icon/footer-icon-1.png",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -543,7 +695,7 @@
       "id": "(app-client)/./public/assets/img/icon/footer-icon-2.png",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -551,7 +703,7 @@
       "id": "(app-client)/./public/assets/img/icon/sidebar-icon-1.png",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -559,7 +711,7 @@
       "id": "(app-client)/./public/assets/img/logo/logo-white.png",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -567,12 +719,12 @@
       "id": "(app-client)/./public/assets/img/logo/logo.png",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
-    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/service/service-author.png": {
-      "id": "(app-client)/./public/assets/img/service/service-author.png",
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/service/service-author-bojan.jpg": {
+      "id": "(app-client)/./public/assets/img/service/service-author-bojan.jpg",
       "name": "*",
       "chunks": [
         "app/page:static/chunks/app/page.js"
@@ -631,7 +783,7 @@
       "id": "(app-client)/./node_modules/next/dist/client/image.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -639,7 +791,7 @@
       "id": "(app-client)/./node_modules/next/dist/client/image.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -647,7 +799,7 @@
       "id": "(app-client)/./node_modules/next/dist/client/link.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -655,7 +807,7 @@
       "id": "(app-client)/./node_modules/next/dist/client/link.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -663,7 +815,7 @@
       "id": "(app-client)/./node_modules/next/dist/shared/lib/head.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -671,7 +823,7 @@
       "id": "(app-client)/./node_modules/next/dist/shared/lib/head.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -695,7 +847,7 @@
       "id": "(app-client)/./src/contextApi/AppProvider.tsx",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -703,7 +855,7 @@
       "id": "(app-client)/./src/hooks/useLoading.ts",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -711,7 +863,7 @@
       "id": "(app-client)/./src/layout/DefaultWrapper.tsx",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -719,7 +871,7 @@
       "id": "(app-client)/./src/layout/header/HeaderTwo.tsx",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -727,7 +879,7 @@
       "id": "(app-client)/./src/layout/header/MobileMenu.tsx",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/privacy/page:static/chunks/app/privacy/page.js"
       ],
       "async": false
     },
@@ -735,7 +887,7 @@
       "id": "(app-client)/./public/assets/img/bg/breadcrumb-bg.jpg",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/vodic/[slug]/page:static/chunks/app/vodic/[slug]/page.js"
       ],
       "async": false
     },
@@ -815,7 +967,7 @@
       "id": "(app-client)/./node_modules/next/dist/shared/lib/lazy-dynamic/dynamic-no-ssr.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/vodic/[slug]/page:static/chunks/app/vodic/[slug]/page.js"
       ],
       "async": false
     },
@@ -823,7 +975,159 @@
       "id": "(app-client)/./node_modules/next/dist/shared/lib/lazy-dynamic/dynamic-no-ssr.js",
       "name": "*",
       "chunks": [
-        "app/service-details/[slug]/page:static/chunks/app/service-details/[slug]/page.js"
+        "app/vodic/[slug]/page:static/chunks/app/vodic/[slug]/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/cjenovnik/automehanicar.jpg": {
+      "id": "(app-client)/./public/assets/img/cjenovnik/automehanicar.jpg",
+      "name": "*",
+      "chunks": [
+        "app/cjenovnik/page:static/chunks/app/cjenovnik/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/cjenovnik/autoprevoznici.jpg": {
+      "id": "(app-client)/./public/assets/img/cjenovnik/autoprevoznici.jpg",
+      "name": "*",
+      "chunks": [
+        "app/cjenovnik/page:static/chunks/app/cjenovnik/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/cjenovnik/frizerski-salon.jpg": {
+      "id": "(app-client)/./public/assets/img/cjenovnik/frizerski-salon.jpg",
+      "name": "*",
+      "chunks": [
+        "app/cjenovnik/page:static/chunks/app/cjenovnik/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/cjenovnik/taxi-prevoz.jpg": {
+      "id": "(app-client)/./public/assets/img/cjenovnik/taxi-prevoz.jpg",
+      "name": "*",
+      "chunks": [
+        "app/cjenovnik/page:static/chunks/app/cjenovnik/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/cjenovnik/udruzenje-gradjana.jpg": {
+      "id": "(app-client)/./public/assets/img/cjenovnik/udruzenje-gradjana.jpg",
+      "name": "*",
+      "chunks": [
+        "app/cjenovnik/page:static/chunks/app/cjenovnik/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/cjenovnik/ugostiteljski-objekat.jpg": {
+      "id": "(app-client)/./public/assets/img/cjenovnik/ugostiteljski-objekat.jpg",
+      "name": "*",
+      "chunks": [
+        "app/cjenovnik/page:static/chunks/app/cjenovnik/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-1.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-1.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-10.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-10.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-11.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-11.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-12.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-12.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-13.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-13.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-2.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-2.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-3.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-3.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-4.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-4.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-5.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-5.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-6.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-6.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-7.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-7.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-8.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-8.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
+      ],
+      "async": false
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/public/assets/img/project/project-img-9.jpg": {
+      "id": "(app-client)/./public/assets/img/project/project-img-9.jpg",
+      "name": "*",
+      "chunks": [
+        "app/project/page:static/chunks/app/project/page.js"
       ],
       "async": false
     }
@@ -906,6 +1210,46 @@
       ],
       "files": [
         "static/css/app/service-details/[slug]/page.css"
+      ]
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/src/app/cjenovnik/page": {
+      "modules": [
+        "/Users/vanjalalos/git/panda_agency/panda/node_modules/aos/dist/aos.css"
+      ],
+      "files": [
+        "static/css/app/cjenovnik/page.css"
+      ]
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/src/app/project/page": {
+      "modules": [
+        "/Users/vanjalalos/git/panda_agency/panda/node_modules/aos/dist/aos.css"
+      ],
+      "files": [
+        "static/css/app/project/page.css"
+      ]
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/src/app/vodic/[slug]/page": {
+      "modules": [
+        "/Users/vanjalalos/git/panda_agency/panda/node_modules/aos/dist/aos.css"
+      ],
+      "files": [
+        "static/css/app/vodic/[slug]/page.css"
+      ]
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/src/app/terms/page": {
+      "modules": [
+        "/Users/vanjalalos/git/panda_agency/panda/node_modules/aos/dist/aos.css"
+      ],
+      "files": [
+        "static/css/app/terms/page.css"
+      ]
+    },
+    "/Users/vanjalalos/git/panda_agency/panda/src/app/privacy/page": {
+      "modules": [
+        "/Users/vanjalalos/git/panda_agency/panda/node_modules/aos/dist/aos.css"
+      ],
+      "files": [
+        "static/css/app/privacy/page.css"
       ]
     }
   }

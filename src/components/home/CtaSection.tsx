@@ -12,7 +12,7 @@ const CtaSection = () => {
                         </div>
                         <div className="cta-number-text fix">
                             <span className="uppercase">Besplatne konsultacije</span>
-                            <h3><a href="tell:6668880000">+387 65 314 131</a></h3>
+                            <h3><a href="tel:+38765314131">+387 65 314 131</a></h3>
                         </div>
                     </div>
                     <div className="cta-description" style={{ flexBasis: "28%", marginLeft: "50px" }}>

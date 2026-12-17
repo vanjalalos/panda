@@ -1,7 +1,8 @@
 import Link from "next/link";
 import React from "react";
 import Image from "next/image";
-import author from "../../../public/assets/img/service/service-author.png";
+import author from "../../../public/assets/img/service/service-author-bojan.jpg";
+import guides_data from "@/data/guides-data";
 
 const ServiceSection = () => {
   return (
@@ -27,12 +28,12 @@ const ServiceSection = () => {
               <p className="mb-45">
               Pomažemo vam da jednostavno i sigurno započnete ili organizujete svoje poslovanje. Pogledajte kako vam možemo olakšati registraciju i vođenje svih vrsta djelatnosti i organizacija.
               </p>
-              <div className="kservice-author">
+              <div className="kservice-author align-items-center">
                 <div className="kservice-author-img mr-30">
                   <Image
                     src={author}
-                    style={{ width: "100%", height: "auto" }}
-                    alt="img not found"
+                    style={{ width: "60px", height: "60px", maxWidth: "none", display: "block" }}
+                    alt="Bojan Obradović"
                   />
                 </div>
                 <div className="kservice-author-sign">
@@ -47,66 +48,23 @@ const ServiceSection = () => {
               data-aos="fade-down"
               data-aos-duration="1000"
             >
-              <div className="col-sm-6 custom-pad-20">
-                <div className="kservice text-center mb-20">
-                  <div className="kservice-icon">
-                    <i className="flaticon-analytics"></i>
-                  </div>
-                  <div className="kservice-content">
-                    <h5 className="kservice-content-title">
-                      <Link href="/service-details">
-                      Registrovanje<br />
-                        SP
-                      </Link>
-                    </h5>
-                  </div>
-                </div>
-              </div>
-              <div className="col-sm-6 custom-pad-20">
-                <div className="kservice text-center mb-20">
-                  <div className="kservice-icon">
-                    <i className="flaticon-marketing"></i>
-                  </div>
-                  <div className="kservice-content">
-                    <h5 className="kservice-content-title">
-                      <Link href="/service-details">
-                      Osnivanje <br />
-                        DOO
-                      </Link>
-                    </h5>
+              {guides_data.map((guide) => (
+                <div className="col-sm-6 custom-pad-20" key={guide.slug}>
+                  <div className="kservice text-center mb-20">
+                    <div className="kservice-icon">
+                      <i className={guide.icon}></i>
+                    </div>
+                    <div className="kservice-content">
+                      <h5 className="kservice-content-title">
+                        <Link href={`/vodic/${guide.slug}`} className="stretched-link">
+                          {guide.cardTitle[0]} <br />
+                          {guide.cardTitle[1]}
+                        </Link>
+                      </h5>
+                    </div>
                   </div>
                 </div>
-              </div>
-              <div className="col-sm-6 custom-pad-20">
-                <div className="kservice text-center mb-20">
-                  <div className="kservice-icon">
-                    <i className="flaticon-profile"></i>
-                  </div>
-                  <div className="kservice-content">
-                    <h5 className="kservice-content-title">
-                      <Link href="/service-details">
-                      Osnivanje  <br />
-                      ZEV
-                      </Link>
-                    </h5>
-                  </div>
-                </div>
-              </div>
-              <div className="col-sm-6 custom-pad-20">
-                <div className="kservice text-center mb-20">
-                  <div className="kservice-icon">
-                    <i className="flaticon-website"></i>
-                  </div>
-                  <div className="kservice-content">
-                    <h5 className="kservice-content-title">
-                      <Link href="/service-details">
-                      Registrovanje  <br />
-                      Udruženja
-                      </Link>
-                    </h5>
-                  </div>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </div>

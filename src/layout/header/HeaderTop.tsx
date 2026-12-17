@@ -53,7 +53,7 @@ const HeaderTop = () => {
                       }}
                       alt="icon not found"
                     />
-                    <Link href="tel:926668880000">+ 387 65 314 131</Link>
+                    <Link href="tel:+38765314131">+ 387 65 314 131</Link>
                   </li>
                 </ul>
               </div>

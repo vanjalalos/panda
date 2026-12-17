@@ -112,7 +112,7 @@ const Footer = () => {
                       }}
                       alt="footer logo"
                     />
-                    <a href="tel:9266688800">+ 387 65 314 131</a>
+                    <a href="tel:+38765314131">+ 387 65 314 131</a>
                   </li>
                 </ul>
               </div>

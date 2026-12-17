@@ -33879,6 +33879,20 @@ input.main-search-input:-ms-input-placeholder {
   background: #fff;
 }
 
+.main-menu-2 ul li:not(:last-child) {
+  margin-right: 48px;
+}
+
+@media (min-width: 1400px) and (max-width: 1700px) {
+  .main-menu-2 ul li:not(:last-child) {
+    margin-right: 30px;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .main-menu-2 ul li:not(:last-child) {
+    margin-right: 18px;
+  }
+}
 .main-menu-2 ul li a {
   color: #777a7e;
 }
@@ -34277,6 +34291,12 @@ input.main-search-input:-ms-input-placeholder {
   color: #0cb85a;
   font-size: 60px;
   display: inline-block;
+}
+
+.kservice-icon i.fal {
+  font-size: 56px;
+  line-height: 1;
+  margin-bottom: 25px;
 }
 
 .kservice-text-subtitle {
@@ -35049,6 +35069,97 @@ input.main-search-input:-ms-input-placeholder {
   line-height: 1.6;
 }
 
+.guide-area .guide-steps-title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.guide-area .guide-group + .guide-group {
+  margin-top: 40px;
+}
+
+.guide-area .guide-group-title {
+  font-size: 18px;
+  color: #0cb85a;
+  border-bottom: 1px solid #e9ebed;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.guide-area ol.process-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.guide-area .step-content strong {
+  color: #242629;
+  font-weight: 700;
+}
+
+.guide-area .guide-item-note {
+  color: #777a7e;
+  font-style: italic;
+}
+
+.guide-area .guide-note {
+  display: flex;
+  gap: 20px;
+  background: rgba(12, 184, 90, 0.08);
+  border-left: 4px solid #0cb85a;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.guide-area .guide-note i {
+  font-size: 28px;
+  color: #0cb85a;
+}
+
+.guide-area .guide-note h4, .guide-area .guide-note .h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.guide-area .guide-note p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.guide-area .guide-link {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: #f2f3f5;
+  border-radius: 8px;
+  color: #242629;
+  font-size: 17px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.guide-area .guide-link i {
+  font-size: 30px;
+  color: #0cb85a;
+  transition: all 0.3s ease;
+}
+
+.guide-area .guide-link:hover {
+  background: #0cb85a;
+  color: #fff;
+}
+
+.guide-area .guide-link:hover i {
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .page-title-wrapper .page-title {
+    font-size: 36px;
+  }
+}
 /* 05. Cta */
 .kquality-icon {
   height: 120px;
@@ -38777,6 +38888,69 @@ footer .common-shape-wrapper .common-shape-inner {
 }
 .pricing-btn .theme-btn:before {
   background: #f2f3f5;
+}
+
+/* Kartice na stranici Cjenovnik */
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  overflow: hidden;
+}
+
+.pricing-card .pricing-card-img img {
+  display: block;
+}
+
+@media (hover: hover) {
+  .pricing-card .pricing-card-img img {
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+  }
+  .pricing-card:hover .pricing-card-img img, .pricing-card:focus-within .pricing-card-img img {
+    filter: grayscale(0%);
+  }
+}
+.pricing-card .pricing-price {
+  padding: 30px 20px 25px 20px;
+}
+
+.pricing-card .pricing-card-title {
+  font-size: 20px;
+  line-height: 1.3;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.pricing-card .pricing-title {
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 900;
+  color: #0cb85a;
+}
+
+.pricing-card .pricing-list-bg {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin: 0px 20px 20px 20px;
+  padding: 30px 20px;
+}
+
+.pricing-card .pricing-list {
+  flex-grow: 1;
+}
+
+.pricing-card .pricing-list ul li {
+  display: flex;
+}
+
+.pricing-card .pricing-list ul li i {
+  flex: 0 0 25px;
+  transform: translateY(5px);
 }
 
 .tp-pricing-tabs {

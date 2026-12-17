@@ -53,6 +53,36 @@
       "static/chunks/main-app.js",
       "static/css/app/service-details/[slug]/page.css",
       "static/chunks/app/service-details/[slug]/page.js"
+    ],
+    "/cjenovnik/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/cjenovnik/page.css",
+      "static/chunks/app/cjenovnik/page.js"
+    ],
+    "/project/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/project/page.css",
+      "static/chunks/app/project/page.js"
+    ],
+    "/vodic/[slug]/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/vodic/[slug]/page.css",
+      "static/chunks/app/vodic/[slug]/page.js"
+    ],
+    "/terms/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/terms/page.css",
+      "static/chunks/app/terms/page.js"
+    ],
+    "/privacy/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/privacy/page.css",
+      "static/chunks/app/privacy/page.js"
     ]
   }
 }

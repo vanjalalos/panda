@@ -57,6 +57,12 @@ const menu_data:menusType[] = [
   //   ],
   // },
   {
+    id: 5,
+    hasDropdown: false,
+    title: "Cjenovnik",
+    link: "/cjenovnik",
+  },
+  {
     id: 4,
     hasDropdown: false,
     title: "Upit za cijenu",

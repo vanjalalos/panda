@@ -93,7 +93,7 @@ const MissionSection = () => {
               />
               <div className="mission-img-text">
                 <h4>Računovodstvo koje razumije vaš biznis</h4>
-                <Link href="/project">Započnimo saradnju </Link>
+                <Link href="/contact">Započnimo saradnju </Link>
               </div>
             </div>
           </div>

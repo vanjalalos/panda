@@ -1,169 +1,48 @@
-import Link from 'next/link';
 import React from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import pricing_data from '@/data/pricing-data';
 
 const PricingSection = () => {
     return (
-        <section className="pricing-area pt-120 pb-90 fix">
+        <section className="pricing-area pt-120 pb-120">
             <div className="container">
-                <nav className="text-center wow fadeInUp mb-40" data-wow-delay=".4s">
-                    <div className="nav tp-pricing-tabs" id="nav-tab" role="tablist">
-                        <button className="nav-link active" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Monthly</button>
-                        <button className="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false">Yearly</button>
-                    </div>
-                </nav>
-                <div className="tab-content" id="nav-tabContent">
-                    <div className="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab">
-                        <div className="row">
-                            <div className="col-lg-4 col-md-6">
-                                <div className="pricing-wrapper text-center mb-30">
-                                    <div className="pricing-icon mb-25">
-                                        <span><i className="fal fa-star"></i></span>
-                                    </div>
-                                    <div className="pricing-price mb-25">
-                                        <h5 className="pricing-subtitle">Star Plan</h5>
-                                        <h3 className="pricing-title">$25.00</h3>
-                                    </div>
-                                    <div className="pricing-list-bg">
-                                        <div className="pricing-list mb-45">
-                                            <ul>
-                                                <li><i className="fal fa-check"></i> Extra features</li>
-                                                <li><i className="fal fa-check"></i> Lifetime free support</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Upgrate options</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Full access</li>
-                                            </ul>
-                                        </div>
-                                        <div className="pricing-btn">
-                                            <Link href="/contact" className="theme-btn">Choose a plan</Link>
-                                        </div>
-                                    </div>
+                <div className="row justify-content-center">
+                    {pricing_data.map((item) => (
+                        <div className="col-xl-4 col-md-6 mb-30" key={item.id}>
+                            <div className="pricing-wrapper pricing-card h-100">
+                                <div className="pricing-card-img">
+                                    <Image
+                                        src={item.img}
+                                        sizes="(min-width: 1200px) 400px, (min-width: 768px) 50vw, 100vw"
+                                        style={{ width: "100%", height: "auto" }}
+                                        alt={item.title}
+                                    />
                                 </div>
-                            </div>
-                            <div className="col-lg-4 col-md-6">
-                                <div className="pricing-wrapper text-center mb-30">
-                                    <div className="pricing-icon mb-25">
-                                        <span><i className="fal fa-heart"></i></span>
-                                    </div>
-                                    <div className="pricing-price mb-25">
-                                        <h5 className="pricing-subtitle">Heart plan</h5>
-                                        <h3 className="pricing-title">$35.00</h3>
-                                    </div>
-                                    <div className="pricing-list-bg">
-                                        <div className="pricing-list mb-45">
-                                            <ul>
-                                                <li><i className="fal fa-check"></i> Extra features</li>
-                                                <li><i className="fal fa-check"></i> Lifetime free support</li>
-                                                <li><i className="fal fa-check"></i> Upgrate options</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Full access</li>
-                                            </ul>
-                                        </div>
-                                        <div className="pricing-btn">
-                                            <Link href="/contact" className="theme-btn">Choose a plan</Link>
-                                        </div>
-                                    </div>
+                                <div className="pricing-price text-center">
+                                    <h3 className="pricing-card-title">{item.title}</h3>
+                                    <p className="pricing-title">{item.price}</p>
                                 </div>
-                            </div>
-                            <div className="col-lg-4 col-md-6">
-                                <div className="pricing-wrapper text-center mb-30">
-                                    <div className="pricing-icon mb-25">
-                                        <span><i className="fal fa-gem"></i></span>
+                                <div className="pricing-list-bg">
+                                    <div className="pricing-list mb-35">
+                                        <ul>
+                                            {item.features.map((feature) => (
+                                                <li key={feature}><i className="fal fa-check"></i> {feature}</li>
+                                            ))}
+                                        </ul>
                                     </div>
-                                    <div className="pricing-price mb-25">
-                                        <h5 className="pricing-subtitle">Diamond Plan</h5>
-                                        <h3 className="pricing-title">$45.00</h3>
-                                    </div>
-                                    <div className="pricing-list-bg">
-                                        <div className="pricing-list mb-45">
-                                            <ul>
-                                                <li><i className="fal fa-check"></i> Extra features</li>
-                                                <li><i className="fal fa-check"></i> Lifetime free support</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Upgrate options</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Full access</li>
-                                            </ul>
-                                        </div>
-                                        <div className="pricing-btn">
-                                            <Link href="/contact" className="theme-btn">Choose a plan</Link>
-                                        </div>
+                                    <div className="pricing-btn text-center">
+                                        <Link href="/contact" className="theme-btn">Pošalji upit</Link>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div className="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab">
-                        <div className="row">
-                            <div className="col-lg-4 col-md-6">
-                                <div className="pricing-wrapper text-center mb-30">
-                                    <div className="pricing-icon mb-25">
-                                        <span><i className="fal fa-star"></i></span>
-                                    </div>
-                                    <div className="pricing-price mb-25">
-                                        <h5 className="pricing-subtitle">Star Plan</h5>
-                                        <h3 className="pricing-title">$45.00</h3>
-                                    </div>
-                                    <div className="pricing-list-bg">
-                                        <div className="pricing-list mb-45">
-                                            <ul>
-                                                <li><i className="fal fa-check"></i> Extra features</li>
-                                                <li><i className="fal fa-check"></i> Lifetime free support</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Upgrate options</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Full access</li>
-                                            </ul>
-                                        </div>
-                                        <div className="pricing-btn">
-                                            <Link href="/contact" className="theme-btn">Choose a plan</Link>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-4 col-md-6">
-                                <div className="pricing-wrapper text-center mb-30">
-                                    <div className="pricing-icon mb-25">
-                                        <span><i className="fal fa-heart"></i></span>
-                                    </div>
-                                    <div className="pricing-price mb-25">
-                                        <h5 className="pricing-subtitle">Heart plan</h5>
-                                        <h3 className="pricing-title">$65.00</h3>
-                                    </div>
-                                    <div className="pricing-list-bg">
-                                        <div className="pricing-list mb-45">
-                                            <ul>
-                                                <li><i className="fal fa-check"></i> Extra features</li>
-                                                <li><i className="fal fa-check"></i> Lifetime free support</li>
-                                                <li><i className="fal fa-check"></i> Upgrate options</li>
-                                                <li><i className="fal fa-times cross-icon"></i> Full access</li>
-                                            </ul>
-                                        </div>
-                                        <div className="pricing-btn">
-                                            <Link href="/contact" className="theme-btn">Choose a plan</Link>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-4 col-md-6">
-                                <div className="pricing-wrapper text-center mb-30">
-                                    <div className="pricing-icon mb-25">
-                                        <span><i className="fal fa-gem"></i></span>
-                                    </div>
-                                    <div className="pricing-price mb-25">
-                                        <h5 className="pricing-subtitle">Diamond Plan</h5>
-                                        <h3 className="pricing-title">$85.00</h3>
-                                    </div>
-                                    <div className="pricing-list-bg">
-                                        <div className="pricing-list mb-45">
-                                            <ul>
-                                                <li><i className="fal fa-check"></i> Extra features</li>
-                                                <li><i className="fal fa-check"></i> Lifetime free support</li>
-                                                <li><i className="fal fa-check"></i> Upgrate options</li>
-                                                <li><i className="fal fa-check"></i> Full access</li>
-                                            </ul>
-                                        </div>
-                                        <div className="pricing-btn">
-                                            <Link href="/contact" className="theme-btn">Choose a plan</Link>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    ))}
+                </div>
+                <div className="services-cta text-center mt-30">
+                    <h3 className="mb-25">Niste pronašli svoju djelatnost?</h3>
+                    <p>Pošaljite nam osnovne podatke o svom poslovanju i pripremićemo Vam ponudu.</p>
+                    <Link href="/upit-za-cijenu" className="theme-btn">Upit za cijenu</Link>
                 </div>
             </div>
         </section>

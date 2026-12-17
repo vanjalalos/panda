@@ -1,17 +1,12 @@
 import React from 'react';
-import dynamic from "next/dynamic";
 import Breadcrumb from '../common/breadcrumb/Breadcrumb';
-import CtaSectionTwo from '../homeTwo/CtaSectionTwo';
-const PricingSection = dynamic(() => import('./PricingSection'), {
-    ssr: false
-})
+import PricingSection from './PricingSection';
 
 const PricingMain = () => {
     return (
         <>
-            <Breadcrumb title='Pricing' subTitle='Pricing' />
+            <Breadcrumb title='Cjenovnik' subTitle='Cjenovnik' />
             <PricingSection />
-            <CtaSectionTwo />
         </>
     );
 };

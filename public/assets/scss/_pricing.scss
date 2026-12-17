@@ -105,6 +105,63 @@
     }
 }
 
+/* Kartice na stranici Cjenovnik */
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    overflow: hidden;
+    & .pricing-card-img img {
+        display: block;
+    }
+    // Crno-bijele slike koje dobiju boju na hover; na ekranima na dodir ostaju u boji
+    @media (hover: hover) {
+        & .pricing-card-img img {
+            filter: grayscale(100%);
+            transition: filter 0.4s ease;
+        }
+        &:hover .pricing-card-img img,
+        &:focus-within .pricing-card-img img {
+            filter: grayscale(0%);
+        }
+    }
+    & .pricing-price {
+        padding: 30px 20px 25px 20px;
+    }
+    & .pricing-card-title {
+        font-size: 20px;
+        line-height: 1.3;
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    & .pricing-title {
+        font-size: 44px;
+        line-height: 1.1;
+        font-weight: 900;
+        color: $theme-color;
+    }
+    & .pricing-list-bg {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        margin: 0px 20px 20px 20px;
+        padding: 30px 20px;
+    }
+    & .pricing-list {
+        flex-grow: 1;
+        & ul li {
+            display: flex;
+            & i {
+                flex: 0 0 25px;
+                transform: translateY(5px);
+            }
+        }
+    }
+}
+
 .tp-pricing-tabs {
     display: inline-flex;
     padding: 5px;

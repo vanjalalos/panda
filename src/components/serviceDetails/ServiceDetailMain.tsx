@@ -146,14 +146,14 @@ const ServiceDetailMain: React.FC<ServiceDetailMainProps> = ({ service }) => {
                       <i className="fas fa-phone theme-color"></i>
                       <div className="contact-content">
                         <span>Telefon</span>
-                        <a href="tel:+38765123456">+387 65 123 456</a>
+                        <a href="tel:+38765314131">+387 65 314 131</a>
                       </div>
                     </div>
                     <div className="contact-item mb-20">
                       <i className="fas fa-envelope theme-color"></i>
                       <div className="contact-content">
                         <span>Email</span>
-                        <a href="mailto:info@panda.ba">info@panda.ba</a>
+                        <a href="mailto:office@panda.ba">office@panda.ba</a>
                       </div>
                     </div>
                     <div className="contact-item">

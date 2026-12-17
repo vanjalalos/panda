@@ -41,7 +41,7 @@ const HeaderTwo = () => {
                     </Link>
                   </div>
                 </div>
-                <div className="col-xl-6 col-4">
+                <div className="col-xl-7 col-4">
                   <div className="main-menu main-menu-2 d-xl-block d-none">
                     <nav id="mobile-menu">
                       <Menus />
@@ -63,7 +63,7 @@ const HeaderTwo = () => {
                     </button>
                   </div>
                 </div>
-                <div className="col-xl-4 d-none d-xl-block">
+                <div className="col-xl-3 d-none d-xl-block">
                   <div className="header-right text-end">
                     <div className="header-social header-social-2">
                      

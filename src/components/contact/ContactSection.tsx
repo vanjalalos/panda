@@ -72,7 +72,7 @@ const ContactSection = () => {
                 <div className="contact-info-text mt-10">
                   <span>pozovite nas</span>
                   <h5>
-                    <Link href="tell:926668880000">+ 387 65 314 131</Link>
+                    <Link href="tel:+38765314131">+ 387 65 314 131</Link>
                   </h5>
                 </div>
               </div>
