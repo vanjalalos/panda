@@ -49,5 +49,9 @@ Komanda ispisuje šta nije u redu ako slanje ne uspije. Zatim na sajtu provjerit
 
 ## 4. Prije puštanja u rad
 
-- [ ] U `src/app/layout.tsx` ukloniti `<meta name="robots" content="noindex, follow" />`, inače Google neće prikazivati sajt. Na testnoj adresi neka ostane.
 - [ ] Uključiti HTTPS.
+
+## Docker
+
+`npm run docker:image` pravi image za linux/amd64 i folder `../za-predaju` sa image-om, `panda.env` i uputstvom.
+Za arm64 server: `npm run docker:image -- arm64`. Uputstvo za pokretanje je u `docker/UPUTSTVO.md`.

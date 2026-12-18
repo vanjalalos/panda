@@ -20,7 +20,6 @@ export default function RootLayout({
           <head>
             <meta httpEquiv="x-ua-compatible" content="ie=edge" />
             <meta name="description" content="Racunovodstvena agencija" />
-            <meta name="robots" content="noindex, follow" />
             <meta
               name="viewport"
               content="width=device-width, initial-scale=1, shrink-to-fit=no"
