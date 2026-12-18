@@ -5,9 +5,6 @@ if (typeof window !== "undefined") {
 }
 import { animationCreate } from "@/utils/utils";
 import Footer from "./footer/Footer";
-import FooterTwo from "./footer/FooterTwo";
-import { usePathname } from "next/navigation";
-import HeaderOne from "./header/HeaderOne";
 import HeaderTwo from "./header/HeaderTwo";
 import Preloader from "@/components/common/Preloader";
 import useLoading from "@/hooks/useLoading";
@@ -20,7 +17,6 @@ interface WrapperProps {
 }
 
 const Wrapper: React.FC<WrapperProps> = ({ children }) => {
-  const pathName = usePathname();
   const isLoading = useLoading(true, 100);
   useEffect(() => {
     AOS.init();
@@ -39,27 +35,11 @@ const Wrapper: React.FC<WrapperProps> = ({ children }) => {
         <>
           <BacktoTop />
 
-          {(() => {
-            switch (pathName) {
-              case "/home-two":
-                return <HeaderTwo />;
-              default:
-                return <HeaderTwo />;
-            }
-          })()}
+          <HeaderTwo />
 
           {children}
 
-          {(() => {
-            switch (pathName) {
-              case "/home-two":
-                return <FooterTwo />;
-              case "/pricing":
-                return <FooterTwo />;
-              default:
-                return <Footer />;
-            }
-          })()}
+          <Footer />
         </>
       )}
     </>

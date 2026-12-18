@@ -30,7 +30,7 @@ const AboutTeamSection = () => {
                   {/* <h5 className="section-subtitle mb-20">{team?.designation}</h5> */}
                   <h2 className="section-title mb-35" style={{ color: "#0cb85a" }}>{team?.title}</h2>
                 </div>
-                <p className="paragraph-2">Bojan veruje u ličan pristup i iskreno partnerstvo sa svakim klijentom. Posvećen je tome da svako rešenje bude prilagođeno i jasno, kako bi poslovanje bilo bezbrižno i uspešno.</p>
+                <p className="paragraph-2">Bojan vjeruje u ličan pristup i iskreno partnerstvo sa svakim klijentom. Posvećen je tome da svako rješenje bude prilagođeno i jasno, kako bi poslovanje bilo bezbrižno i uspješno.</p>
               </div>
               <div className="team__founder-info">
                 <div className="team__founder-item">

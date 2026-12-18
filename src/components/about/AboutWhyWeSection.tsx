@@ -20,7 +20,7 @@ const AboutWhyWeSection = () => {
                                 <ul>
                                     <li><i className="far fa-check"></i>Prijatno je kada saradnja ima lični pečat.</li>
                                     <li><i className="far fa-check"></i>Radimo otvoreno i transparentno.</li>
-                                    <li><i className="far fa-check"></i>Gradimo partnerstva na poverenju.</li>
+                                    <li><i className="far fa-check"></i>Gradimo partnerstva na povjerenju.</li>
                                 </ul>
                             </div>
                         </div>
@@ -48,7 +48,7 @@ const AboutWhyWeSection = () => {
                                     </h2>
                                     <div id="collapseTwo" className="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
                                         <div className="accordion-body">
-                                            <p>Sagledali ste svoj poslovni plan iz više uglova i zaključili da je vreme za velike korake napred. Slobodni smo da Vam pružimo stručno i objektivno savetovanje kako biste svoju ideju razvili na najbolji mogući način.</p>
+                                            <p>Sagledali ste svoj poslovni plan iz više uglova i zaključili da je vrijeme za velike korake naprijed. Slobodni smo da Vam pružimo stručno i objektivno savjetovanje kako biste svoju ideju razvili na najbolji mogući način.</p>
                                         </div>
                                     </div>
                                 </div>

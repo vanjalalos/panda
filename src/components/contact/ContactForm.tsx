@@ -23,6 +23,12 @@ const ContactForm = () => {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const honeypot = readHoneypot(e.currentTarget);
+
+    if (!formData.email.trim() && !formData.phone.trim()) {
+      setSubmitStatus({ type: 'error', message: 'Unesite telefon ili email, da bismo Vam mogli odgovoriti.' });
+      return;
+    }
+
     setIsSubmitting(true);
     setSubmitStatus({ type: null, message: '' });
 
@@ -102,6 +108,7 @@ const ContactForm = () => {
             value={formData.message}
             onChange={handleInputChange}
             placeholder="Napišite poruku"
+            required
           ></textarea>
         </div>
         <div className="col-xxl-12 col-xl-12 mb-20">

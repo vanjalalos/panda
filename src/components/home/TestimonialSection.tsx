@@ -142,7 +142,7 @@ const TestimonialSection = ({ testimonial_space }: classType) => {
                                     </div>
                                     <div className="ktestimonial-author" style={{ paddingLeft: "60px", marginTop: "-60px" }}>
                                         <div className="ktestimonial-author-text">
-                                            <h5 className="uppercase">Vanja Ðurić</h5>
+                                            <h5 className="uppercase">Vanja Đurić</h5>
                                             <span className="uppercase" style={{ color: "#0cb85a" }}>Klijent</span>
                                         </div>
                                     </div>

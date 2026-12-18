@@ -39,7 +39,7 @@ const TermsContent = () => {
                                         2. Korišćenje informacija
                                     </h4>
                                     <p style={{ fontSize: "16px", lineHeight: "1.8", color: "#555", marginBottom: "30px" }}>
-                                        Informacije objavljene na stranici ne predstavljaju pravni, računovodstveni ili poresni savjet. Pre donošenja odluka preporučujemo konsultaciju sa našim stručnjacima.
+                                        Informacije objavljene na stranici ne predstavljaju pravni, računovodstveni ili poreski savjet. Prije donošenja odluka preporučujemo konsultaciju sa našim stručnjacima.
                                     </p>
                                 </div>
 
@@ -48,7 +48,7 @@ const TermsContent = () => {
                                         3. Intelektualno vlasništvo
                                     </h4>
                                     <p style={{ fontSize: "16px", lineHeight: "1.8", color: "#555", marginBottom: "30px" }}>
-                                        Svi tekstovi, slike i drugi sadržavi na ovoj stranici zaštićeni su autorskim pravom. Nije dozvoljeno njihovo kopiranje ili distribucija bez našeg pisanog odobrenja.
+                                        Svi tekstovi, slike i drugi sadržaji na ovoj stranici zaštićeni su autorskim pravom. Nije dozvoljeno njihovo kopiranje ili distribucija bez našeg pisanog odobrenja.
                                     </p>
                                 </div>
 

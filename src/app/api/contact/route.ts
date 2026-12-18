@@ -19,6 +19,13 @@ export async function POST(request: NextRequest) {
       message
     } = body;
 
+    if (!String(message ?? '').trim() || !(String(email ?? '').trim() || String(phone ?? '').trim())) {
+      return NextResponse.json(
+        { success: false, message: 'Unesite poruku i telefon ili email.' },
+        { status: 400 }
+      );
+    }
+
     // Email to admin
     const adminEmailHtml = `
       <!DOCTYPE html>

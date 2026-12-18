@@ -16,7 +16,7 @@ export default function RootLayout({
   return (
     <>
       <AppProvider>
-        <html lang="en">
+        <html lang="sr-Latn-BA">
           <head>
             <meta httpEquiv="x-ua-compatible" content="ie=edge" />
             <meta name="description" content="Racunovodstvena agencija" />

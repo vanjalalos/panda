@@ -1,5 +1,4 @@
 "use client"
-import Link from "next/link";
 import React, { useState } from "react";
 import HoneypotField from "@/components/common/HoneypotField";
 import { HONEYPOT_FIELD, readHoneypot } from "@/utils/honeypot";
@@ -39,6 +38,12 @@ const PriceInquirySection = () => {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const honeypot = readHoneypot(e.currentTarget);
+
+    if (!formData.email.trim() && !formData.phone.trim()) {
+      setSubmitStatus({ type: 'error', message: 'Unesite telefon ili email, da bismo Vam mogli odgovoriti.' });
+      return;
+    }
+
     setIsSubmitting(true);
     setSubmitStatus({ type: null, message: '' });
 

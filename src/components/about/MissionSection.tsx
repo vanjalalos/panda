@@ -39,19 +39,19 @@ const MissionSection = () => {
                 radimo samo knjiženje – temeljno se upoznajemo s vašim
                 poslovanjem, ciljevima i zakonskim obavezama kako bismo vam
                 pružili tačne i pravovremene informacije. Dovoljno smo
-                prilagodljivi da razumemo specifične potrebe svakog klijenta, a
-                dovoljno iskusni da ponudimo kvalitetno, profesionalno rešenje.{" "}
+                prilagodljivi da razumijemo specifične potrebe svakog klijenta, a
+                dovoljno iskusni da ponudimo kvalitetno, profesionalno rješenje.{" "}
                 {isExpanded && (
                   <>
-                    Verujemo da je računovodstvo stub uspešnog biznisa i zato radimo
+                    Vjerujemo da je računovodstvo stub uspješnog biznisa i zato radimo
                     tako da vas minimalno opterećujemo, a omogućimo vam sigurne,
                     promišljene poslovne odluke. Pored računovodstvenih usluga,
-                    nudimo i poresko i investiciono savetovanje, kao i druge
+                    nudimo i poresko i investiciono savjetovanje, kao i druge
                     finansijske konsultacije. Od 2007. gradimo dugoročna partnerstva
-                    zasnovana na poverenju i kvalitetu, što potvrđuje i veliki broj
+                    zasnovana na povjerenju i kvalitetu, što potvrđuje i veliki broj
                     naših lojalnih klijenata. Naš tim čine iskusni i visoko
-                    obrazovani stručnjaci, spremni da svoje znanje dele s vama.
-                    Govorimo engleski i ruski jezik i verujemo da ćete ostati naš
+                    obrazovani stručnjaci, spremni da svoje znanje dijele s vama.
+                    Govorimo engleski i ruski jezik i vjerujemo da ćete ostati naš
                     klijent samo ako budete u potpunosti zadovoljni uslugom.
                   </>
                 )}
