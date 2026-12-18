@@ -1,6 +1,8 @@
 "use client"
 import Link from "next/link";
 import React, { useState } from "react";
+import HoneypotField from "@/components/common/HoneypotField";
+import { HONEYPOT_FIELD, readHoneypot } from "@/utils/honeypot";
 
 const PriceInquirySection = () => {
   const [formData, setFormData] = useState({
@@ -34,8 +36,9 @@ const PriceInquirySection = () => {
     }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const honeypot = readHoneypot(e.currentTarget);
     setIsSubmitting(true);
     setSubmitStatus({ type: null, message: '' });
 
@@ -45,7 +48,7 @@ const PriceInquirySection = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, [HONEYPOT_FIELD]: honeypot }),
       });
 
       const result = await response.json();
@@ -86,6 +89,7 @@ const PriceInquirySection = () => {
             </div>
                         <div className="contact-form">
               <form id="price-inquiry-form" onSubmit={handleSubmit}>
+                <HoneypotField />
                 <div className="row">
                   <div className="col-xxl-12 col-xl-12 col-lg-12 mb-20">
                     <input 

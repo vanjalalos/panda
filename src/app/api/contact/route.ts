@@ -1,9 +1,16 @@
 import { NextRequest, NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { escapeHtml, sendFormEmails } from '@/utils/mail';
+import { isSpam } from '@/utils/honeypot';
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
+
+    // Bot dobija isti odgovor kao i čovjek, ali se ništa ne šalje
+    if (isSpam(body)) {
+      return NextResponse.json({ success: true, message: 'Poruka je uspješno poslana. Uskoro ćemo vas kontaktirati.' });
+    }
+
     const {
       name,
       email,
@@ -11,17 +18,6 @@ export async function POST(request: NextRequest) {
       subject,
       message
     } = body;
-
-    // Create email transporter
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || 'live.smtp.mailtrap.io',
-      port: parseInt(process.env.SMTP_PORT || '587'),
-      secure: false,
-      auth: {
-        user: process.env.SMTP_USER || 'api',
-        pass: process.env.SMTP_PASS || 'your-api-token',
-      },
-    });
 
     // Email to admin
     const adminEmailHtml = `
@@ -38,16 +34,13 @@ export async function POST(request: NextRequest) {
           .field { margin-bottom: 15px; }
           .label { font-weight: bold; color: #4CAF50; }
           .value { margin-left: 10px; }
-          .message-box { background-color: white; padding: 15px; border-left: 3px solid #4CAF50; margin-top: 10px; }
+          .message-box { background-color: white; padding: 15px; border-left: 3px solid #4CAF50; margin-top: 10px; white-space: pre-line; }
           .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
         </style>
       </head>
       <body>
         <div class="container">
           <div class="header">
-            <div style="text-align: center; margin-bottom: 15px;">
-              <img src="/assets/img/logo/logo-white.png" alt="Panda Logo" style="width: 120px; height: auto;" />
-            </div>
             <h1>Nova kontakt poruka</h1>
             <p>Knjigovodstveni biro Panda</p>
           </div>
@@ -55,35 +48,33 @@ export async function POST(request: NextRequest) {
           <div class="content">
             <div class="field">
               <span class="label">Ime:</span>
-              <span class="value">${name || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(name) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Email:</span>
-              <span class="value">${email || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(email) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Telefon:</span>
-              <span class="value">${phone || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(phone) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Predmet:</span>
-              <span class="value">${subject || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(subject) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Poruka:</span>
-              <div class="message-box">
-                ${message || 'Nije navedeno'}
-              </div>
+              <div class="message-box">${escapeHtml(message) || 'Nije navedeno'}</div>
             </div>
           </div>
           
           <div class="footer">
             <p>Ova poruka je poslana sa web stranice Knjigovodstvenog biroa Panda</p>
-            <p>Datum: ${new Date().toLocaleString('hr-HR')}</p>
+            <p>Datum: ${new Date().toLocaleString('hr-HR', { timeZone: 'Europe/Sarajevo' })}</p>
           </div>
         </div>
       </body>
@@ -109,15 +100,12 @@ export async function POST(request: NextRequest) {
       <body>
         <div class="container">
           <div class="header">
-            <div style="text-align: center; margin-bottom: 15px;">
-              <img src="/assets/img/logo/logo-white.png" alt="Panda Logo" style="width: 120px; height: auto;" />
-            </div>
             <h1>Hvala vam na poruci!</h1>
             <p>Knjigovodstveni biro Panda</p>
           </div>
           
           <div class="content">
-            <p>Poštovani/a ${name},</p>
+            <p>Poštovani/a ${escapeHtml(name).slice(0, 100)},</p>
             
             <p>Zahvaljujemo vam na kontaktiranju. Uskoro ćemo vam odgovoriti na vašu poruku.</p>
             
@@ -142,23 +130,11 @@ export async function POST(request: NextRequest) {
       </html>
     `;
 
-    // Send email to admin
-    await transporter.sendMail({
-      from: process.env.FROM_EMAIL || 'office@panda.ba',
-      to: process.env.ADMIN_EMAIL || 'office@panda.ba',
-      subject: `🐼 Nova kontakt poruka - ${subject || 'Bez predmeta'}`,
-      html: adminEmailHtml,
+    await sendFormEmails({
+      clientEmail: email,
+      admin: { subject: `🐼 Nova kontakt poruka - ${subject || 'Bez predmeta'}`, html: adminEmailHtml },
+      confirmation: { subject: 'Potvrda kontakt poruke - Knjigovodstveni biro Panda', html: clientEmailHtml },
     });
-
-    // Send confirmation email to client
-    if (email) {
-      await transporter.sendMail({
-        from: process.env.FROM_EMAIL || 'office@panda.ba',
-        to: email,
-        subject: 'Potvrda kontakt poruke - Knjigovodstveni biro Panda',
-        html: clientEmailHtml,
-      });
-    }
 
     return NextResponse.json({ 
       success: true, 

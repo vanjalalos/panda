@@ -1,9 +1,16 @@
 import { NextRequest, NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { escapeHtml, escapeList, sendFormEmails } from '@/utils/mail';
+import { isSpam } from '@/utils/honeypot';
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
+
+    // Bot dobija isti odgovor kao i čovjek, ali se ništa ne šalje
+    if (isSpam(body)) {
+      return NextResponse.json({ success: true, message: 'Upit je uspješno poslat. Uskoro ćemo vas kontaktirati.' });
+    }
+
     const {
       companyName,
       businessType,
@@ -17,17 +24,6 @@ export async function POST(request: NextRequest) {
       email,
       additionalQuestion
     } = body;
-
-    // Create email transporter (you'll need to configure this with your email service)
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || 'live.smtp.mailtrap.io',
-      port: parseInt(process.env.SMTP_PORT || '587'),
-      secure: false, // true for 465, false for other ports
-      auth: {
-        user: process.env.SMTP_USER || 'api',
-        pass: process.env.SMTP_PASS || 'your-api-token',
-      },
-    });
 
     // Email to admin
     const adminEmailHtml = `
@@ -50,9 +46,6 @@ export async function POST(request: NextRequest) {
       <body>
         <div class="container">
           <div class="header">
-            <div style="text-align: center; margin-bottom: 15px;">
-              <img src="/assets/img/logo/logo-white.png" alt="Panda Logo" style="width: 120px; height: auto;" />
-            </div>
             <h1>Novi upit za cijenu</h1>
             <p>Knjigovodstveni biro Panda</p>
           </div>
@@ -60,59 +53,59 @@ export async function POST(request: NextRequest) {
           <div class="content">
             <div class="field">
               <span class="label">Naziv firme:</span>
-              <span class="value">${companyName || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(companyName) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Vrsta djelatnosti:</span>
-              <span class="value">${businessType?.join(', ') || 'Nije navedeno'}</span>
+              <span class="value">${escapeList(businessType) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">PDV obveznik:</span>
-              <span class="value">${pdvObligation?.join(', ') || 'Nije navedeno'}</span>
+              <span class="value">${escapeList(pdvObligation) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Preduzetnik:</span>
-              <span class="value">${entrepreneurType?.join(', ') || 'Nije navedeno'}</span>
+              <span class="value">${escapeList(entrepreneurType) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Broj zaposlenih:</span>
-              <span class="value">${employees || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(employees) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Prosječan broj ulaznih računa:</span>
-              <span class="value">${incomingInvoices || 'Nije navedeno'} (mjesečnih)</span>
+              <span class="value">${escapeHtml(incomingInvoices) || 'Nije navedeno'} (mjesečnih)</span>
             </div>
             
             <div class="field">
               <span class="label">Prosječan broj izlaznih računa:</span>
-              <span class="value">${outgoingInvoices || 'Nije navedeno'} (mjesečnih)</span>
+              <span class="value">${escapeHtml(outgoingInvoices) || 'Nije navedeno'} (mjesečnih)</span>
             </div>
             
             <div class="field">
               <span class="label">Prosječan broj mjesečnih izvoda:</span>
-              <span class="value">${monthlyStatements || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(monthlyStatements) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Telefon:</span>
-              <span class="value">${phone || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(phone) || 'Nije navedeno'}</span>
             </div>
             
             <div class="field">
               <span class="label">Email:</span>
-              <span class="value">${email || 'Nije navedeno'}</span>
+              <span class="value">${escapeHtml(email) || 'Nije navedeno'}</span>
             </div>
             
             ${additionalQuestion ? `
             <div class="field">
               <span class="label">Dodatno pitanje:</span>
               <div class="value" style="margin-top: 10px; padding: 10px; background-color: white; border-left: 3px solid #4CAF50;">
-                ${additionalQuestion}
+                ${escapeHtml(additionalQuestion)}
               </div>
             </div>
             ` : ''}
@@ -120,7 +113,7 @@ export async function POST(request: NextRequest) {
           
           <div class="footer">
             <p>Ovaj upit je poslat sa web stranice Knjigovodstvenog biroa Panda</p>
-            <p>Datum: ${new Date().toLocaleString('hr-HR')}</p>
+            <p>Datum: ${new Date().toLocaleString('hr-HR', { timeZone: 'Europe/Sarajevo' })}</p>
           </div>
         </div>
       </body>
@@ -146,9 +139,6 @@ export async function POST(request: NextRequest) {
       <body>
         <div class="container">
           <div class="header">
-            <div style="text-align: center; margin-bottom: 15px;">
-              <img src="/assets/img/logo/logo-white.png" alt="Panda Logo" style="width: 120px; height: auto;" />
-            </div>
             <h1>Hvala vam na upitu!</h1>
             <p>Knjigovodstveni biro Panda</p>
           </div>
@@ -179,23 +169,11 @@ export async function POST(request: NextRequest) {
       </html>
     `;
 
-    // Send email to admin
-    await transporter.sendMail({
-      from: process.env.FROM_EMAIL || 'office@panda.ba',
-      to: process.env.ADMIN_EMAIL || 'office@panda.ba',
-      subject: '🐼 Novi upit za cijenu - Knjigovodstveni biro Panda',
-      html: adminEmailHtml,
+    await sendFormEmails({
+      clientEmail: email,
+      admin: { subject: '🐼 Novi upit za cijenu - Knjigovodstveni biro Panda', html: adminEmailHtml },
+      confirmation: { subject: 'Potvrda upita za cijenu - Knjigovodstveni biro Panda', html: clientEmailHtml },
     });
-
-    // Send confirmation email to client
-    if (email) {
-      await transporter.sendMail({
-        from: process.env.FROM_EMAIL || 'office@panda.ba',
-        to: email,
-        subject: 'Potvrda upita za cijenu - Knjigovodstveni biro Panda',
-        html: clientEmailHtml,
-      });
-    }
 
     return NextResponse.json({ 
       success: true, 
